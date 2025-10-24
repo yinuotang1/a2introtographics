@@ -1,0 +1,21 @@
+name: 4620-A3
+channels:
+  - anaconda
+  - conda-forge
+dependencies:
+  - python=3.10.0
+  - pip
+  - nb_conda_kernels
+  - notebook>=5.3
+  - jupyter_server
+
+  - pip:
+    - ipywidgets
+    - matplotlib
+    - nbconvert
+    - notebook
+    - numpy
+    - pillow
+    - tifffile
+    - ipympl
+    - nodejs-bin
